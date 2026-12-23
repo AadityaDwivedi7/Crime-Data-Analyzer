@@ -38,7 +38,7 @@ df = pd.read_csv("data/clean_crimes.csv")
 df.to_sql(
     "crimes",
     conn,
-    if_exists="append",
+    if_exists="replace",
     index=False
 )
 
