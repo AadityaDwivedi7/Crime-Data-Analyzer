@@ -21,7 +21,7 @@ columns = [
 df = df[columns]
 
 df = df.dropna()
-
+df["LOCATION"] = df["LOCATION"].str.split().str.join(" ")
 df["Date Rptd"] = pd.to_datetime(df["Date Rptd"])
 
 df.to_csv(
