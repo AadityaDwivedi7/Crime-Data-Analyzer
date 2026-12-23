@@ -27,12 +27,9 @@ def crime_by_type():
 
 def arrest_rate():
 
-    df = load_data()
-
-    return (
-        df["Status Desc"]
-        .value_counts()
-    )
+    def arrest_rate():
+    status = load_data()["Status Desc"]
+    return status.isin(["Adult Arrest", "Juv Arrest"]).mean() * 100
 
 def hotspots():
 
