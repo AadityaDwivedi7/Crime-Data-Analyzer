@@ -16,7 +16,7 @@ reports_tab = ttk.Frame(notebook)
 notebook.add(dashboard_tab, text="Dashboard")
 notebook.add(search_tab, text="Search")
 notebook.add(analytics_tab, text="Analytics")
-# notebook.add(reports_tab, text="Reports")
+
 
 notebook.pack(fill="both", expand=True)
 
