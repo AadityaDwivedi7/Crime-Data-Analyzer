@@ -27,7 +27,6 @@ def crime_by_type():
 
 def arrest_rate():
 
-    def arrest_rate():
     status = load_data()["Status Desc"]
     return status.isin(["Adult Arrest", "Juv Arrest"]).mean() * 100
 
